@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://huggingface.co/zhenghuayu/ASqureEdit"><img src="assets/buttons/hugging-face.png" width="98" height="34" alt="Hugging Face model weights"></a>
-  <a href="https://doi.org/10.1007/978-3-032-37010-5_38"><img src="assets/buttons/paper-en.png" width="52" height="34" alt="ECCV 2026 paper"></a>
+  <a href="https://huayu-zheng.github.io/a2edit-project-page/assets/paper/A_Square_Edit.pdf"><img src="assets/buttons/paper-en.png" width="52" height="34" alt="ECCV 2026 paper"></a>
   <a href="https://huayu-zheng.github.io/a2edit-project-page/"><img src="assets/buttons/project-page-en.png" width="92" height="34" alt="Project page"></a>
 </p>
 
